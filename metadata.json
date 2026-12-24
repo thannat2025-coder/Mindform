@@ -1,0 +1,6 @@
+{
+  "name": "MindForm",
+  "description": "Encrypted child & adolescent psychiatry case formulation and psychodynamic formulation app with voice, text, and document AI analysis and report export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
